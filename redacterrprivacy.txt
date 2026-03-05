@@ -1,0 +1,11 @@
+Privacy Policy for Redacterr
+Effective Date: March 5, 2026
+1. No Data Collection Redacterr does not collect, store, or transmit any personal information, usage data, or identifiers. We do not use cookies, tracking pixels, or any internal analytics.
+2. 100% On-Device Processing All document processing, including Optical Character Recognition (OCR) and text redaction, is performed locally on your device using Apple's Vision framework.
+No Uploads: Your images and PDFs are never sent to a server or any third-party service.
+No Retention: Redacted files are stored in a temporary directory on your device only for as long as necessary to facilitate the "Share" function. They are cleared according to standard iOS system protocols.
+3. File Access The app only accesses specific files that you explicitly select via the system-provided File Picker. It does not have broad access to your photo library or file system.
+4. No Third-Party SDKs Redacterr does not include any third-party libraries, advertising SDKs, or analytics trackers.
+5. Contact Us If you have any questions about this Privacy Policy, you may contact the developer at asareaw@gmail.com
+
+
